@@ -1,0 +1,11 @@
+variable,var,n_missing,pct_missing,denominator
+Income-to-poverty ratio,pir,787,13.066578117217334,6023
+Waist circumference,waist,297,4.931097459737672,6023
+Systolic BP,sbp,199,3.30400132824174,6023
+Diastolic BP,dbp,199,3.30400132824174,6023
+BMI,bmi,94,1.5606840444960983,6023
+"Sleep, weekends",sleep_we,66,1.0957994354972604,6023
+"Sleep, weekdays",sleep_wd,64,1.0625933919973436,6023
+BP medication status,bp_med,7,0.11622115224970944,6023
+Smoking status,smoking,7,0.11622115224970944,6023
+Education,education,4,0.06641208699983397,6023

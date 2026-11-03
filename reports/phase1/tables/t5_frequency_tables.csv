@@ -1,0 +1,42 @@
+variable,var,level,n,pct_unweighted,pct_weighted
+Sex,sex,Men,2595,45.24058577405858,49.12235470166555
+Sex,sex,Women,3141,54.75941422594142,50.87764529833444
+Age group (years),age_group,20-39,1439,25.087168758716874,34.512952240086165
+Age group (years),age_group,40-59,1658,28.905160390516038,34.05029394067261
+Age group (years),age_group,60+,2639,46.007670850767084,31.436753819241215
+Race and Hispanic origin,race,Mexican American,380,6.624825662482566,7.052395411066904
+Race and Hispanic origin,race,Other Hispanic,572,9.9721059972106,9.38454679013019
+Race and Hispanic origin,race,Non-Hispanic White,3415,59.53626220362622,60.77045758356665
+Race and Hispanic origin,race,Non-Hispanic Black,682,11.889818688981869,10.586097840173123
+Race and Hispanic origin,race,Non-Hispanic Asian,322,5.613668061366806,6.1585673783606465
+Race and Hispanic origin,race,Other/Multiracial,365,6.363319386331939,6.047934996702489
+Education,education,Less than 9th grade,271,4.727019012733298,3.780897682550786
+Education,education,9-11th grade,444,7.744636316064888,6.205508692571138
+Education,education,High school/GED,1205,21.018663875806734,25.94772890799636
+Education,education,Some college/AA,1746,30.4552590266876,29.52236212378203
+Education,education,College graduate+,2067,36.054421768707485,34.54350259309968
+Education,education,Missing,3,,
+Family income-to-poverty ratio,pir_cat,<1.30,1078,21.547071756945833,19.33207838114428
+Family income-to-poverty ratio,pir_cat,1.30-3.49,1887,37.71736957825305,37.65154027777383
+Family income-to-poverty ratio,pir_cat,>=3.50,2038,40.73555866480112,43.016381341081896
+Family income-to-poverty ratio,pir_cat,Missing,733,,
+Smoking status,smoking,Never,3356,58.57915866643393,61.9875600496416
+Smoking status,smoking,Former,1522,26.566591028102636,23.565345752369513
+Smoking status,smoking,Current,851,14.854250305463431,14.447094197988887
+Smoking status,smoking,Missing,7,,
+BMI category (kg/m2),bmi_cat,Underweight (<18.5),77,1.3556338028169015,1.4484491084660125
+BMI category (kg/m2),bmi_cat,Normal (18.5-24.9),1449,25.510563380281692,26.180738304322894
+BMI category (kg/m2),bmi_cat,Overweight (25-29.9),1825,32.13028169014085,32.151048989114294
+BMI category (kg/m2),bmi_cat,Obesity (>=30),2329,41.00352112676056,40.2197635980968
+BMI category (kg/m2),bmi_cat,Missing,56,,
+Habitual sleep category,sleep_cat,Short (<7 h),1169,20.380055788005578,19.436789388903026
+Habitual sleep category,sleep_cat,Recommended (7 to <9 h),3379,58.908647140864716,61.22829059988194
+Habitual sleep category,sleep_cat,Long (>=9 h),1188,20.711297071129707,19.33492001121503
+Measured BP category,bp_cat,Normal,2512,43.793584379358435,47.04154912681784
+Measured BP category,bp_cat,Elevated,824,14.365411436541144,14.157036943822792
+Measured BP category,bp_cat,Stage 1,1320,23.01255230125523,22.6339775282732
+Measured BP category,bp_cat,Stage 2,1080,18.828451882845187,16.16743640108617
+Taking antihypertensive medication,bp_med,No,3910,68.16596931659693,74.74422275162077
+Taking antihypertensive medication,bp_med,Yes,1826,31.834030683403068,25.255777248379225
+Hypertension (ACC/AHA 2017),htn,No,2571,44.82217573221757,51.01537385759245
+Hypertension (ACC/AHA 2017),htn,Yes,3165,55.17782426778243,48.98462614240754

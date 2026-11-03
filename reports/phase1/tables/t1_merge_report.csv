@@ -1,0 +1,7 @@
+file,component,description,eligible,rows,unique_seqn,matched_in_demo,rows_after_merge
+DEMO_L,Demographics,"Demographics, interview/exam status, sample weights, design variables",all ages,11933,11933,11933,11933
+BPXO_L,Examination (MEC),Blood pressure: three oscillometric readings,8+ years,7801,7801,7801,11933
+BMX_L,Examination (MEC),"Body measures: weight, height, BMI, waist",all ages,8860,8860,8860,11933
+SLQ_L,Questionnaire (home/phone),Sleep: usual sleep/wake times and derived sleep hours,16+ years,8501,8501,8501,11933
+BPQ_L,Questionnaire (home/phone),Blood pressure & cholesterol: diagnosis and medication,16+ years,8501,8501,8501,11933
+SMQ_L,Questionnaire (home/phone),Cigarette smoking,18+ years,9015,9015,9015,11933
