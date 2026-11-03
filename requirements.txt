@@ -1,0 +1,11 @@
+# Python >= 3.11 (developed with 3.13). PDF step also needs Google Chrome, Chromium or Edge.
+pandas==3.1.0
+numpy==2.5.4
+matplotlib==3.11.2
+jinja2==3.1.6
+openpyxl==3.1.5
+pytest==9.2.0
+# notebook only
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
