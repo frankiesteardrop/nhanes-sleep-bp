@@ -1,0 +1,8 @@
+{
+  "n_analytic": 5736,
+  "design_df": 15,
+  "sbp_mean": 121.27497066978079,
+  "htn_prev": 0.48984626142407534,
+  "anova_p_classical": 1.791456115733126e-05,
+  "anova_p_design_sbp": 0.08407617246601264
+}

@@ -1,0 +1,11 @@
+method,outcome,statistic_name,statistic,df1,df2,p
+"Classical one-way ANOVA (unweighted, independent)",sbp,F,10.950760931983577,2.0,5733.0,1.791456115733126e-05
+Welch ANOVA,sbp,F,10.334550957881655,2.0,2271.275370013957,3.4045558608879005e-05
+Classical ANOVA on log(SBP),sbp,F,9.613586041405476,2.0,5733.0,6.789819483935048e-05
+Kruskal-Wallis,sbp,H,16.61356164709225,2.0,,0.00024683737881138777
+Levene (centre = median),sbp,W,9.227037058852488,,,9.981238352605586e-05
+"Design-based Wald test (2 contrasts, Korn-Graubard F)",sbp,F,2.9704828894823363,2.0,14.0,0.08407617246601264
+"Design-based Wald test (2 contrasts, Korn-Graubard F)",htn,F,4.311570903005334,2.0,14.0,0.03475568284139518
+Effect size: eta2 (sample),sbp,eta2 (sample),0.003805716184848533,,,
+Effect size: omega2 (sample),sbp,omega2 (sample),0.0034575855386633383,,,
+Effect size: R2 (weighted),sbp,R2 (weighted),0.002019921496042555,,,
