@@ -1,0 +1,14 @@
+{
+  "n_total": 11933,
+  "n_analytic": 5736,
+  "n_strata": 15,
+  "n_psu": 30,
+  "sum_weights_millions": 231.86251542483,
+  "kish_deff": 1.5249155659951064,
+  "wt_min": 4581.595095,
+  "wt_max": 227108.296958,
+  "whole_hour_share": 66.71896792189679,
+  "n_weekday_gt_weekend": 2428,
+  "corr_sbp_sleep": -0.0010570253178507137,
+  "corr_sbp_age": 0.38029781058244594
+}

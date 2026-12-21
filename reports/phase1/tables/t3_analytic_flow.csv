@@ -1,0 +1,8 @@
+step,n_remaining,n_excluded
+All participants in DEMO_L,11933,0
+Aged 20 years or older,7809,4124
+Examined in the MEC (RIDSTATR = 2),6064,1745
+Not pregnant at exam (RIDEXPRG != 1),6023,41
+>= 1 valid systolic and diastolic reading,5824,199
+Weekday and weekend sleep hours reported,5743,81
+Antihypertensive medication status known,5736,7

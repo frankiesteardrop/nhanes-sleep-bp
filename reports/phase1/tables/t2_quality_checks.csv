@@ -1,0 +1,20 @@
+check,variable,count,denominator,decision
+Duplicate records (same SEQN twice in a file),SEQN (all files),0,54611,none found; one row = one person
+Refused / don't know,BPQ020,4,6023,set to missing
+Refused / don't know,BPQ150,3,6023,set to missing
+Skip pattern: BPQ150 blank because BPQ020 = No,BPQ150,3710,6023,recoded to 'not on medication' (not missing)
+Skip-pattern violation: BPQ150 answered but BPQ020 != Yes,BPQ150,0,6023,none found
+Refused / don't know,DMDEDUC2,4,6023,set to missing
+Refused / don't know,SMQ020 / SMQ040,7,6023,set to missing
+Refused / don't know clock times,SLQ300 / SLQ310,64,6023,sleep hours missing for these persons; excluded by flow step 6
+Bottom-coded sleep (value 2 = '< 3 h'),SLD012 / SLD013,35,6023,kept as 2 h; category 'Short' is unaffected
+Top-coded sleep (value 14 = '>= 14 h'),SLD012 / SLD013,42,6023,kept as 14 h; category 'Long' is unaffected
+SLD012 differs from hours recomputed from SLQ300/SLQ310,SLD012,0,5703,0 expected: NCHS derivation reproduced; keep SLD012
+Age top-coded at 80 (= 80 or older),RIDAGEYR,311,5736,kept; mean age slightly understated; use age groups
+Income-to-poverty ratio missing,INDFMPIR,733,5736,kept (covariate only); reported as its own category
+Income-to-poverty ratio top-coded at 5,INDFMPIR,1286,5736,kept
+Only one or two of the three BP readings,BPXOSY1-3,21,5736,mean of available readings (NCHS rule)
+Systolic <= diastolic in any reading,BPXOSY/BPXODI,0,5736,none found (device edit rule)
+SBP readings differ by > 30 mmHg within person,BPXOSY1-3,26,5736,"flagged, kept (plausible variability)"
+BMI < 15 or > 70 kg/m2,BMXBMI,3,5736,"flagged, kept (measured by trained staff)"
+Pregnancy code present for a man,RIDEXPRG,0,6023,none found
