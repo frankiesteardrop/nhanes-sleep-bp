@@ -1,0 +1,14 @@
+file,url,downloaded_utc,bytes,sha256
+data/raw/DEMO_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt,2026-11-01 13:13,2582160,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23
+data/raw/docs/DEMO_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.htm,2026-11-01 13:13,88008,d85d99207a3f03345f1f16223537005bc85b9ea3a67e84c8f0543aaf89d43975
+data/raw/BPXO_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.xpt,2026-11-01 13:13,696720,189aa9bed689d2c69cf8d780b01de85073276fea5694dd52cdf696229f9054a6
+data/raw/docs/BPXO_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPXO_L.htm,2026-11-01 13:13,29840,9f0f7db59f1df6a0ba546aa92a5414810cc367d7015625578cf8d5a98df8b949
+data/raw/BMX_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.xpt,2026-11-01 13:13,1563200,44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170
+data/raw/docs/BMX_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BMX_L.htm,2026-11-01 13:13,53617,1d10934773f995bf994cca2f3e1de1e7bd2901f79c519b3faa88c1e3d4eaa18c
+data/raw/SLQ_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt,2026-11-01 13:13,375840,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741
+data/raw/docs/SLQ_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.htm,2026-11-01 13:13,22057,317a1ccc81fede563dc18194e3341599e6b9fcaf4368915db7463c32a2f42dd4
+data/raw/BPQ_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.xpt,2026-11-01 13:13,409680,0acde3af0526c375942fe0735e3bf69a0422bcbc606f98a478209d2f47baa4b5
+data/raw/docs/BPQ_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/BPQ_L.htm,2026-11-01 13:13,20058,a53de1dd9f2461717b0b84dca4f52056c4db9876af9e63e3fbb1c5ee78c80847
+data/raw/SMQ_L.xpt,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SMQ_L.xpt,2026-11-01 13:13,651120,abbefebfa5585b1e19c079fa14be20c113a4649318070197214b258d05b93c50
+data/raw/docs/SMQ_L.htm,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SMQ_L.htm,2026-11-01 13:13,31348,ed1178c439a311cd6b866e9061c51abbbef6403a4239844a7a81075f2f3a850d
+data/external/response_rates_2021_2023.xlsx,https://wwwn.cdc.gov/nchs/data/ResponseRates/NHANES-August-2021-August-2023-Response-Rates.xlsx,2026-11-01 13:13,22734,900201ed1cbadc517c8e332efd3d02e6377abddcd383f7ba435f528941eddda1
